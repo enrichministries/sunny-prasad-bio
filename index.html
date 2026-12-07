@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#D6C8B7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+    <title>Rev. Dr. Sunny Prasad | Digital Business Card</title>
+
+    <!-- Google Fonts: Barlow Condensed for editorial headlines + Inter for refined body copy -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration with Porcelain, Warm Sand & Obsidian Palette -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Barlow Condensed', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        porcelain: '#FAF9F7',
+                        stonebg: '#E8E5DF',
+                        sand: {
+                            50: '#F5F2ED',
+                            100: '#EBE6DE',
+                            200: '#DDD6CA',
+                            300: '#C8B9A6',
+                            400: '#B5A28B',
+                        },
+                        obsidian: {
+                            950: '#0E0E0D',
+                            900: '#141413',
+                            800: '#1F1E1C',
+                            700: '#2D2B28',
+                        },
+                        cobalt: '#2E528C',
+                        terracotta: '#C44B3B',
+                        muted: '#6E6A63',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased bg-porcelain sm:bg-stonebg dark:bg-obsidian-900 sm:dark:bg-obsidian-950 text-obsidian-900 dark:text-porcelain min-h-[100dvh] overflow-x-hidden [-webkit-tap-highlight-color:transparent] transition-colors duration-300 selection:bg-sand-300/40 selection:text-obsidian-900 dark:selection:text-porcelain">
+
+    <!-- Main Centered Mobile-First Container (Full-bleed app feel on mobile, floating card on tablet/desktop) -->
+    <main class="w-full max-w-md mx-auto p-0 sm:px-4 sm:py-10">
+
+        <!-- Digital Business Card Shell -->
+        <article class="min-h-[100dvh] sm:min-h-0 flex flex-col bg-porcelain dark:bg-obsidian-900 rounded-none sm:rounded-[2rem] shadow-none sm:shadow-[0_24px_60px_-15px_rgba(20,20,19,0.14)] sm:dark:shadow-[0_24px_60px_-15px_rgba(0,0,0,0.65)] border-0 sm:border border-sand-200/80 dark:border-obsidian-700/80 overflow-hidden pb-20 sm:pb-0 transition-colors duration-300">
+
+            <!-- Warm Linen / Taupe Editorial Cover Banner (Compact on mobile for above-the-fold links) -->
+            <div class="relative h-28 sm:h-36 bg-gradient-to-br from-[#D6C8B7] via-[#C9B8A3] to-[#B7A38C] dark:from-[#2B2723] dark:via-[#221F1C] dark:to-[#181614]">
+                <!-- Soft Architectural Sunlight Sheen -->
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_25%_20%,rgba(255,255,255,0.45),transparent_55%)] dark:bg-[radial-gradient(circle_at_25%_20%,rgba(200,185,166,0.16),transparent_55%)]"></div>
+
+                <!-- Top Utility Bar (Respects mobile notch safe area & 44px touch targets) -->
+                <div class="relative z-10 flex items-center justify-between px-4 sm:px-5 pt-[max(1rem,env(safe-area-inset-top))]">
+                    <!-- Location Pill -->
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-medium tracking-wide bg-porcelain/85 dark:bg-obsidian-900/80 text-obsidian-900 dark:text-sand-100 backdrop-blur-md border border-white/60 dark:border-obsidian-700 shadow-sm">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        Bangalore, India
+                    </span>
+
+                    <!-- Utility Icon Buttons (Share & Theme Toggle with 44px mobile touch targets) -->
+                    <div class="flex items-center gap-2">
+                        <button
+                            id="shareBtn"
+                            type="button"
+                            aria-label="Share digital business card"
+                            title="Share Card"
+                            class="w-11 h-11 sm:w-9 sm:h-9 flex items-center justify-center rounded-full bg-porcelain/85 hover:bg-white dark:bg-obsidian-900/80 dark:hover:bg-obsidian-800 text-obsidian-900 dark:text-porcelain backdrop-blur-md border border-white/60 dark:border-obsidian-700 shadow-sm transition-all active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
+                            </svg>
+                        </button>
+
+                        <button
+                            id="themeToggleBtn"
+                            type="button"
+                            aria-label="Toggle dark mode"
+                            title="Toggle Theme"
+                            class="w-11 h-11 sm:w-9 sm:h-9 flex items-center justify-center rounded-full bg-porcelain/85 hover:bg-white dark:bg-obsidian-900/80 dark:hover:bg-obsidian-800 text-obsidian-900 dark:text-porcelain backdrop-blur-md border border-white/60 dark:border-obsidian-700 shadow-sm transition-all active:scale-95">
+                            <!-- Sun Icon (shown in dark mode) -->
+                            <svg id="sunIcon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                            </svg>
+                            <!-- Moon Icon (shown in light mode) -->
+                            <svg id="moonIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Header Section -->
+            <div class="px-5 sm:px-6 pb-6 sm:pb-7 text-center">
+                <!-- Overlapping Porcelain-Framed Avatar -->
+                <!-- Replace the src URL below with Rev. Dr. Sunny Prasad's portrait photo -->
+                <div class="relative -mt-12 sm:-mt-16 mb-3 sm:mb-4 inline-block">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1.5 bg-porcelain dark:bg-obsidian-900 shadow-lg ring-1 ring-sand-200 dark:ring-obsidian-700">
+                        <img
+                            id="profilePhoto"
+                            src="https://placehold.co/320x320/141413/FAF9F7?text=Rev.+Dr.+SP"
+                            alt="Portrait of Rev. Dr. Sunny Prasad"
+                            onerror="this.onerror=null; this.src='https://placehold.co/320x320/2D2B28/FAF9F7?text=SP';"
+                            class="w-full h-full object-cover rounded-full bg-sand-100 dark:bg-obsidian-800"
+                        />
+                    </div>
+                    <!-- Minimal Cobalt Verified Mark -->
+                    <span
+                        title="Ordained Minister, Assemblies of God"
+                        class="absolute bottom-0.5 right-0.5 sm:bottom-1 sm:right-1 flex items-center justify-center w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-cobalt text-white ring-2 ring-porcelain dark:ring-obsidian-900 shadow-sm">
+                        <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" />
+                        </svg>
+                    </span>
+                </div>
+
+                <!-- Eyebrow Category -->
+                <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-muted dark:text-sand-300">
+                    Ordained Minister • Assemblies of God
+                </p>
+
+                <!-- Editorial Condensed Display Name -->
+                <h1 class="mt-1.5 font-display text-[2.15rem] sm:text-[2.6rem] font-bold uppercase tracking-tight leading-none text-obsidian-900 dark:text-porcelain">
+                    Rev. Dr. Sunny Prasad
+                </h1>
+
+                <!-- Primary Ministry Roles -->
+                <p class="mt-2 text-sm font-medium text-obsidian-900 dark:text-sand-100">
+                    President, Enrich Ministries
+                </p>
+                <p class="mt-0.5 text-xs sm:text-sm text-muted dark:text-sand-300/80 leading-relaxed max-w-xs mx-auto">
+                    Director – Youth &amp; Worship Ministry, CDSIAG (Karnataka &amp; Goa)
+                </p>
+
+                <!-- Porcelain Swatch-Inspired Accent Dots & Credential Pills -->
+                <div class="mt-3.5 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-medium bg-white dark:bg-obsidian-800 text-obsidian-900 dark:text-sand-100 border border-sand-200 dark:border-obsidian-700">
+                        <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                        D.Min. (SABC)
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-medium bg-white dark:bg-obsidian-800 text-obsidian-900 dark:text-sand-100 border border-sand-200 dark:border-obsidian-700">
+                        <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                        Worship Educator
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full text-[11px] sm:text-xs font-medium bg-white dark:bg-obsidian-800 text-obsidian-900 dark:text-sand-100 border border-sand-200 dark:border-obsidian-700">
+                        <span class="w-1.5 h-1.5 rounded-full bg-obsidian-900 dark:bg-sand-300"></span>
+                        Itinerant Preacher
+                    </span>
+                </div>
+
+                <!-- Primary Obsidian Direct WhatsApp Button (Editorial High-Contrast CTA) -->
+                <div class="mt-5 sm:mt-6">
+                    <a
+                        href="https://wa.me/919844105095"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex items-center justify-between w-full min-h-[52px] py-3.5 px-5 rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 dark:bg-porcelain dark:hover:bg-sand-100 text-porcelain dark:text-obsidian-900 font-medium text-sm sm:text-base shadow-lg shadow-obsidian-900/15 dark:shadow-black/30 transition-all active:scale-[0.98]">
+                        <span class="flex items-center gap-3">
+                            <!-- WhatsApp Icon -->
+                            <svg class="w-5 h-5 fill-current shrink-0 text-emerald-400 dark:text-emerald-600" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.469-5.297-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.312.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.328-.312.5-.156.188-.328.406-.469.547-.156.156-.312.328-.141.641.188.312.812 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.562.312.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.312.422-.266.703-.156.281.109 1.797.844 2.109 1 .312.156.516.234.594.359.078.141.078.781-.172 1.484z"/>
+                            </svg>
+                            <span>Message on WhatsApp</span>
+                        </span>
+                        <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-white/10 dark:bg-obsidian-900/10 group-hover:translate-x-0.5 transition-transform">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Secondary Quick Actions: Call Direct & Save Contact -->
+                <div class="mt-2.5 sm:mt-3 grid grid-cols-2 gap-2.5">
+                    <a
+                        href="tel:+919844105095"
+                        class="flex items-center justify-center gap-2 min-h-[46px] py-2.5 px-4 rounded-xl bg-sand-50 hover:bg-sand-100 dark:bg-obsidian-800 dark:hover:bg-obsidian-700 text-obsidian-900 dark:text-porcelain border border-sand-200 dark:border-obsidian-700 text-xs sm:text-sm font-medium transition-all active:scale-[0.97]">
+                        <svg class="w-4 h-4 text-cobalt dark:text-sand-300 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                        </svg>
+                        <span>Call Direct</span>
+                    </a>
+
+                    <button
+                        id="saveContactBtn"
+                        type="button"
+                        class="flex items-center justify-center gap-2 min-h-[46px] py-2.5 px-4 rounded-xl bg-sand-50 hover:bg-sand-100 dark:bg-obsidian-800 dark:hover:bg-obsidian-700 text-obsidian-900 dark:text-porcelain border border-sand-200 dark:border-obsidian-700 text-xs sm:text-sm font-medium transition-all active:scale-[0.97]">
+                        <svg class="w-4 h-4 text-terracotta dark:text-sand-300 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+                        <span>Save Contact</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hairline Editorial Divider -->
+            <div class="mx-5 sm:mx-6 border-t border-sand-200/80 dark:border-obsidian-700/80"></div>
+
+            <!-- Portfolio & Ministry Links Section -->
+            <section id="linksSection" class="p-5 sm:p-6" aria-labelledby="links-heading">
+                <div class="flex items-baseline justify-between mb-3.5 sm:mb-4">
+                    <h2 id="links-heading" class="font-display text-xl font-bold uppercase tracking-wide text-obsidian-900 dark:text-porcelain">
+                        Ministry &amp; Social
+                    </h2>
+                    <span class="text-[11px] font-medium text-muted dark:text-sand-300">
+                        4 Channels
+                    </span>
+                </div>
+
+                <div class="space-y-2.5">
+                    <!-- Website: Enrich Ministries -->
+                    <a
+                        href="https://enrichministries.github.io/Enrich-/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex items-center justify-between min-h-[64px] p-3.5 rounded-2xl bg-white hover:bg-sand-50 dark:bg-obsidian-800/70 dark:hover:bg-obsidian-800 border border-sand-200/90 dark:border-obsidian-700 hover:border-sand-300 dark:hover:border-sand-400/50 active:scale-[0.98] transition-all">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-sand-100 dark:bg-obsidian-700 text-obsidian-900 dark:text-sand-100 shrink-0 group-hover:bg-obsidian-900 group-hover:text-porcelain dark:group-hover:bg-porcelain dark:group-hover:text-obsidian-900 transition-colors">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-sm font-semibold text-obsidian-900 dark:text-porcelain truncate">Enrich Ministries</p>
+                                <p class="text-xs text-muted dark:text-sand-300/80 truncate">Official Website &amp; Worship Resources</p>
+                            </div>
+                        </div>
+                        <svg class="w-4 h-4 text-muted group-hover:text-obsidian-900 dark:group-hover:text-porcelain group-hover:translate-x-0.5 transition-all shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+
+                    <!-- YouTube -->
+                    <a
+                        href="https://www.youtube.com/@sunnysunitha"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex items-center justify-between min-h-[64px] p-3.5 rounded-2xl bg-white hover:bg-sand-50 dark:bg-obsidian-800/70 dark:hover:bg-obsidian-800 border border-sand-200/90 dark:border-obsidian-700 hover:border-terracotta/40 dark:hover:border-terracotta/60 active:scale-[0.98] transition-all">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-terracotta/10 text-terracotta dark:bg-terracotta/20 shrink-0 group-hover:bg-terracotta group-hover:text-white transition-colors">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-sm font-semibold text-obsidian-900 dark:text-porcelain truncate">YouTube Channel</p>
+                                <p class="text-xs text-muted dark:text-sand-300/80 truncate">@sunnysunitha • Worship &amp; Teachings</p>
+                            </div>
+                        </div>
+                        <svg class="w-4 h-4 text-muted group-hover:text-terracotta group-hover:translate-x-0.5 transition-all shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a
+                        href="https://www.instagram.com/sunnyprasad.bangalore/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex items-center justify-between min-h-[64px] p-3.5 rounded-2xl bg-white hover:bg-sand-50 dark:bg-obsidian-800/70 dark:hover:bg-obsidian-800 border border-sand-200/90 dark:border-obsidian-700 hover:border-sand-300 dark:hover:border-sand-400/50 active:scale-[0.98] transition-all">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-sand-100 dark:bg-obsidian-700 text-obsidian-900 dark:text-sand-100 shrink-0 group-hover:bg-obsidian-900 group-hover:text-porcelain dark:group-hover:bg-porcelain dark:group-hover:text-obsidian-900 transition-colors">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-sm font-semibold text-obsidian-900 dark:text-porcelain truncate">Instagram</p>
+                                <p class="text-xs text-muted dark:text-sand-300/80 truncate">@sunnyprasad.bangalore</p>
+                            </div>
+                        </div>
+                        <svg class="w-4 h-4 text-muted group-hover:text-obsidian-900 dark:group-hover:text-porcelain group-hover:translate-x-0.5 transition-all shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+
+                    <!-- Facebook -->
+                    <a
+                        href="https://www.facebook.com/sunnyprasad.bangalore"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group flex items-center justify-between min-h-[64px] p-3.5 rounded-2xl bg-white hover:bg-sand-50 dark:bg-obsidian-800/70 dark:hover:bg-obsidian-800 border border-sand-200/90 dark:border-obsidian-700 hover:border-cobalt/40 dark:hover:border-cobalt/60 active:scale-[0.98] transition-all">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-cobalt/10 text-cobalt dark:bg-cobalt/25 dark:text-blue-300 shrink-0 group-hover:bg-cobalt group-hover:text-white transition-colors">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-sm font-semibold text-obsidian-900 dark:text-porcelain truncate">Facebook</p>
+                                <p class="text-xs text-muted dark:text-sand-300/80 truncate">sunnyprasad.bangalore</p>
+                            </div>
+                        </div>
+                        <svg class="w-4 h-4 text-muted group-hover:text-cobalt dark:group-hover:text-blue-300 group-hover:translate-x-0.5 transition-all shrink-0 ml-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Hairline Editorial Divider -->
+            <div class="mx-5 sm:mx-6 border-t border-sand-200/80 dark:border-obsidian-700/80"></div>
+
+            <!-- Biography & Ministry Profile Section (Minimalist Accordion Style) -->
+            <section id="bioSection" class="p-5 sm:p-6 flex-1" aria-labelledby="bio-heading">
+                <button
+                    id="bioToggleBtn"
+                    type="button"
+                    aria-expanded="true"
+                    class="w-full min-h-[44px] flex items-center justify-between text-left group focus:outline-none">
+                    <h2 id="bio-heading" class="font-display text-xl font-bold uppercase tracking-wide text-obsidian-900 dark:text-porcelain">
+                        About &amp; Ministry
+                    </h2>
+                    <span id="bioToggleSymbol" class="w-8 h-8 flex items-center justify-center rounded-full border border-sand-200 dark:border-obsidian-700 text-obsidian-900 dark:text-porcelain text-base leading-none group-hover:bg-sand-100 dark:group-hover:bg-obsidian-800 transition-colors">
+                        &minus;
+                    </span>
+                </button>
+
+                <div id="bioContent" class="mt-4 space-y-4 text-sm leading-relaxed text-muted dark:text-sand-200/85">
+                    <p>
+                        <strong class="font-semibold text-obsidian-900 dark:text-porcelain">Rev. Dr. Sunny Prasad</strong> is an ordained minister of the Assemblies of God and serves as the Director for Youth and Worship Ministry for the Central District Council of South India Assemblies of God (CDSIAG Karnataka &amp; Goa). He is also the President of <strong class="font-semibold text-obsidian-900 dark:text-porcelain">Enrich Ministries</strong>, a ministry that specializes in catering to the needs of the local church in the areas of worship and music and preparing the next generation to fulfill the mandate of the Kingdom.
+                    </p>
+
+                    <p>
+                        Apart from teaching <em class="text-obsidian-900 dark:text-porcelain not-italic font-medium">Worship Leadership</em> courses at different Bible colleges, he specializes in conducting worship team seminars and workshops. He is an itinerant preacher and Bible teacher.
+                    </p>
+
+                    <!-- Editorial Warm-Sand Highlight Cards for Education & Family -->
+                    <div class="grid grid-cols-1 gap-2.5 pt-1">
+                        <div class="p-4 rounded-2xl bg-sand-50 dark:bg-obsidian-800/80 border border-sand-200/80 dark:border-obsidian-700">
+                            <p class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-cobalt dark:text-sand-300 mb-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-cobalt"></span>
+                                Education
+                            </p>
+                            <p class="text-xs sm:text-sm text-obsidian-900 dark:text-sand-100 leading-relaxed">
+                                Doctorate of Ministry (D.Min.) from the Center for Global Leadership Development (SABC).
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-sand-50 dark:bg-obsidian-800/80 border border-sand-200/80 dark:border-obsidian-700">
+                            <p class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-terracotta dark:text-sand-300 mb-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-terracotta"></span>
+                                Family
+                            </p>
+                            <p class="text-xs sm:text-sm text-obsidian-900 dark:text-sand-100 leading-relaxed">
+                                Resides in Bangalore with his wife, Sunitha, who ministers in marriage and family. They are blessed with two beautiful daughters, Sthuthi and Shreya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Editorial Warm-Sand Bottom Action Strip (Inspired by Reference Footer Bar) -->
+            <footer class="bg-sand-100 dark:bg-obsidian-800 border-t border-sand-200 dark:border-obsidian-700">
+                <a
+                    href="https://wa.me/919844105095"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="group flex items-center justify-center gap-2 px-6 py-4 text-xs sm:text-sm font-medium text-obsidian-900 dark:text-porcelain hover:bg-sand-200/60 dark:hover:bg-obsidian-700/60 transition-colors">
+                    <span>Invite for Workshops &amp; Ministry</span>
+                    <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                </a>
+                <div class="px-6 py-2.5 bg-obsidian-900 dark:bg-obsidian-950 text-center">
+                    <p class="text-[11px] tracking-wide text-sand-200/80">
+                        &copy; <span id="currentYear"></span> Rev. Dr. Sunny Prasad &bull; Enrich Ministries
+                    </p>
+                </div>
+            </footer>
+
+        </article>
+    </main>
+
+    <!-- Mobile Thumb-Zone Sticky Quick Bar (Inspired by Reference Obsidian Bottom Navigation) -->
+    <nav
+        aria-label="Quick contact actions"
+        class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-obsidian-900/95 dark:bg-obsidian-950/95 backdrop-blur-md border-t border-obsidian-700/70 px-3 pt-2 pb-[max(0.6rem,env(safe-area-inset-bottom))] shadow-[0_-8px_30px_rgba(0,0,0,0.2)]">
+        <div class="max-w-md mx-auto grid grid-cols-4 gap-1">
+            <!-- WhatsApp -->
+            <a
+                href="https://wa.me/919844105095"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-porcelain active:bg-white/10 transition-colors">
+                <svg class="w-5 h-5 fill-current text-emerald-400" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.984S17.547 2 12.031 2zm5.813 14.078c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.109-1.344-5.141-4.469-5.297-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.312.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.156.328-.312.5-.156.188-.328.406-.469.547-.156.156-.312.328-.141.641.188.312.812 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.562.312.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.312.422-.266.703-.156.281.109 1.797.844 2.109 1 .312.156.516.234.594.359.078.141.078.781-.172 1.484z"/>
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide text-porcelain">WhatsApp</span>
+            </a>
+
+            <!-- Call -->
+            <a
+                href="tel:+919844105095"
+                class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-sand-300 hover:text-porcelain active:bg-white/10 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide">Call</span>
+            </a>
+
+            <!-- Save Contact -->
+            <button
+                id="mobileSaveBtn"
+                type="button"
+                class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-sand-300 hover:text-porcelain active:bg-white/10 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zM4 19.235v-.11a6.375 6.375 0 0112.75 0v.109A12.318 12.318 0 0110.374 21c-2.331 0-4.512-.645-6.374-1.766z" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide">Save</span>
+            </button>
+
+            <!-- Share -->
+            <button
+                id="mobileShareBtn"
+                type="button"
+                class="flex flex-col items-center justify-center gap-1 py-1.5 rounded-xl text-sand-300 hover:text-porcelain active:bg-white/10 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />
+                </svg>
+                <span class="text-[10px] font-medium tracking-wide">Share</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Non-Blocking Toast Notification (Positioned above mobile sticky bar) -->
+    <div
+        id="toast"
+        role="status"
+        aria-live="polite"
+        class="fixed bottom-24 sm:bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-obsidian-900 dark:bg-porcelain text-porcelain dark:text-obsidian-900 text-xs sm:text-sm font-medium shadow-xl opacity-0 pointer-events-none translate-y-2 transition-all duration-300 flex items-center gap-2 whitespace-nowrap">
+        <svg class="w-4 h-4 text-sand-300 dark:text-cobalt shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+        </svg>
+        <span id="toastMessage">Action completed</span>
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        (function () {
+            'use strict';
+
+            // DOM Elements
+            const htmlEl = document.documentElement;
+            const themeToggleBtn = document.getElementById('themeToggleBtn');
+            const sunIcon = document.getElementById('sunIcon');
+            const moonIcon = document.getElementById('moonIcon');
+            const saveContactBtn = document.getElementById('saveContactBtn');
+            const shareBtn = document.getElementById('shareBtn');
+            const mobileSaveBtn = document.getElementById('mobileSaveBtn');
+            const mobileShareBtn = document.getElementById('mobileShareBtn');
+            const bioToggleBtn = document.getElementById('bioToggleBtn');
+            const bioToggleSymbol = document.getElementById('bioToggleSymbol');
+            const bioContent = document.getElementById('bioContent');
+            const toastEl = document.getElementById('toast');
+            const toastMessageEl = document.getElementById('toastMessage');
+            const currentYearEl = document.getElementById('currentYear');
+
+            let toastTimeout = null;
+
+            /**
+             * Display a subtle toast message at the bottom of the viewport.
+             * @param {string} message - Message to show to the user.
+             */
+            function showToast(message) {
+                try {
+                    toastMessageEl.textContent = message;
+                    toastEl.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+                    toastEl.classList.add('opacity-100', 'translate-y-0');
+
+                    if (toastTimeout) {
+                        clearTimeout(toastTimeout);
+                    }
+                    toastTimeout = setTimeout(() => {
+                        toastEl.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+                        toastEl.classList.remove('opacity-100', 'translate-y-0');
+                    }, 2800);
+                } catch (error) {
+                    console.error('Toast notification error:', error);
+                }
+            }
+
+            /**
+             * Apply light or dark theme and update toggle icons.
+             * @param {boolean} isDark - Whether dark mode should be enabled.
+             */
+            function applyTheme(isDark) {
+                if (isDark) {
+                    htmlEl.classList.add('dark');
+                    sunIcon.classList.remove('hidden');
+                    moonIcon.classList.add('hidden');
+                } else {
+                    htmlEl.classList.remove('dark');
+                    sunIcon.classList.add('hidden');
+                    moonIcon.classList.remove('hidden');
+                }
+            }
+
+            /**
+             * Initialize theme, defaulting to the crisp porcelain light aesthetic unless saved.
+             */
+            function initTheme() {
+                try {
+                    const savedTheme = localStorage.getItem('sp_card_theme');
+                    if (savedTheme === 'dark') {
+                        applyTheme(true);
+                    } else {
+                        applyTheme(false);
+                    }
+                } catch (error) {
+                    applyTheme(false);
+                }
+            }
+
+            // Theme Toggle Click Handler
+            themeToggleBtn.addEventListener('click', () => {
+                const isNowDark = !htmlEl.classList.contains('dark');
+                applyTheme(isNowDark);
+                try {
+                    localStorage.setItem('sp_card_theme', isNowDark ? 'dark' : 'light');
+                } catch (error) {
+                    // Ignore storage restrictions
+                }
+            });
+
+            /**
+             * Generate and trigger download of a standard .vcf (vCard 3.0) contact file.
+             */
+            function downloadVCard() {
+                try {
+                    const vCardLines = [
+                        'BEGIN:VCARD',
+                        'VERSION:3.0',
+                        'N:Prasad;Sunny;;Rev. Dr.;',
+                        'FN:Rev. Dr. Sunny Prasad',
+                        'ORG:Enrich Ministries / CDSIAG',
+                        'TITLE:President, Enrich Ministries | Director – Youth & Worship Ministry',
+                        'TEL;TYPE=CELL,VOICE:+919844105095',
+                        'URL:https://enrichministries.github.io/Enrich-/',
+                        'ADR;TYPE=HOME:;;Bangalore;Karnataka;;India',
+                        'NOTE:Ordained Minister (Assemblies of God). Director for Youth & Worship Ministry (CDSIAG Karnataka & Goa). President of Enrich Ministries. YouTube: @sunnysunitha',
+                        'END:VCARD'
+                    ];
+
+                    const blob = new Blob([vCardLines.join('\r\n')], { type: 'text/vcard;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const link = document.createElement('a');
+                    link.href = url;
+                    link.download = 'Rev_Dr_Sunny_Prasad.vcf';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                    URL.revokeObjectURL(url);
+
+                    showToast('Contact card (.vcf) downloaded');
+                } catch (error) {
+                    console.error('vCard generation failed:', error);
+                    showToast('Unable to download contact card');
+                }
+            }
+
+            saveContactBtn.addEventListener('click', downloadVCard);
+            if (mobileSaveBtn) {
+                mobileSaveBtn.addEventListener('click', downloadVCard);
+            }
+
+            /**
+             * Copy text reliably inside iframe or standard browser environments using execCommand fallback.
+             * @param {string} text - Text to copy to clipboard.
+             * @returns {boolean} True if copy succeeded.
+             */
+            function copyTextFallback(text) {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.setAttribute('readonly', '');
+                textArea.style.position = 'fixed';
+                textArea.style.top = '-9999px';
+                textArea.style.left = '-9999px';
+                document.body.appendChild(textArea);
+                textArea.select();
+                textArea.setSelectionRange(0, text.length);
+
+                let success = false;
+                try {
+                    success = document.execCommand('copy');
+                } catch (err) {
+                    success = false;
+                }
+                document.body.removeChild(textArea);
+                return success;
+            }
+
+            /**
+             * Share the digital business card via Web Share API or copy details to clipboard.
+             */
+            async function handleShare() {
+                const shareData = {
+                    title: 'Rev. Dr. Sunny Prasad | Digital Business Card',
+                    text: 'Connect with Rev. Dr. Sunny Prasad – President, Enrich Ministries & Director for Youth and Worship Ministry (CDSIAG).',
+                    url: window.location.href
+                };
+
+                try {
+                    if (navigator.share && window.location.protocol.startsWith('http')) {
+                        await navigator.share(shareData);
+                        showToast('Card shared successfully');
+                    } else {
+                        const fallbackText = `${shareData.title}\nWhatsApp: https://wa.me/919844105095\nWebsite: https://enrichministries.github.io/Enrich-/`;
+                        const copied = copyTextFallback(fallbackText);
+                        showToast(copied ? 'Contact details copied to clipboard' : 'Ready to share');
+                    }
+                } catch (error) {
+                    if (error.name !== 'AbortError') {
+                        const fallbackText = `${shareData.title}\nWhatsApp: https://wa.me/919844105095\nWebsite: https://enrichministries.github.io/Enrich-/`;
+                        const copied = copyTextFallback(fallbackText);
+                        showToast(copied ? 'Contact details copied to clipboard' : 'Share canceled');
+                    }
+                }
+            }
+
+            shareBtn.addEventListener('click', handleShare);
+            if (mobileShareBtn) {
+                mobileShareBtn.addEventListener('click', handleShare);
+            }
+
+            // Expand / Collapse Biography Section with Minimalist + / − Indicator
+            bioToggleBtn.addEventListener('click', () => {
+                const isHidden = bioContent.classList.toggle('hidden');
+                bioToggleSymbol.innerHTML = isHidden ? '&plus;' : '&minus;';
+                bioToggleBtn.setAttribute('aria-expanded', String(!isHidden));
+            });
+
+            // Set Footer Year & Initialize Theme on Load
+            if (currentYearEl) {
+                currentYearEl.textContent = new Date().getFullYear();
+            }
+            initTheme();
+        })();
+    </script>
+</body>
+</html>
