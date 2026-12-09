@@ -7,6 +7,27 @@
     <meta name="theme-color" content="#EDE2D6" media="(prefers-color-scheme: light)">
     <title>Dr. Sunny Prasad | Digital Business Card</title>
 
+    <!-- WhatsApp / Open Graph Link Preview Meta Tags -->
+    <meta name="description" content="Rev. Dr. Sunny Prasad – President, Enrich Ministries & Director for Youth and Worship Ministry (CDSIAG Karnataka & Goa). Connect via WhatsApp, view ministry links, and save contact.">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Enrich Ministries">
+    <meta property="og:title" content="Dr. Sunny Prasad | Enrich Ministries & Youth Worship Director">
+    <meta property="og:description" content="President, Enrich Ministries • Director – Youth & Worship Ministry, CDSIAG (Karnataka & Goa). Tap to message on WhatsApp, explore ministry channels, or save contact.">
+    <meta property="og:url" content="https://enrichministries.github.io/Enrich-/">
+    <!-- Upload the downloaded whatsapp-preview.png (1200x630) to your hosting root so WhatsApp displays it -->
+    <meta property="og:image" content="https://enrichministries.github.io/Enrich-/whatsapp-preview.png">
+    <meta property="og:image:secure_url" content="https://enrichministries.github.io/Enrich-/whatsapp-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dr. Sunny Prasad – President, Enrich Ministries & Director for Youth and Worship Ministry">
+
+    <!-- Twitter / X Large Preview Card Fallback -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dr. Sunny Prasad | Enrich Ministries & Youth Worship Director">
+    <meta name="twitter:description" content="President, Enrich Ministries • Director – Youth & Worship Ministry, CDSIAG (Karnataka & Goa). Connect directly on WhatsApp.">
+    <meta name="twitter:image" content="https://enrichministries.github.io/Enrich-/whatsapp-preview.png">
+
     <!-- Google Fonts: Plus Jakarta Sans & Inter for refined, warm editorial typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -294,7 +315,7 @@
                         rel="noopener noreferrer"
                         class="group flex items-center justify-between min-h-[64px] p-3.5 rounded-2xl bg-white hover:bg-cream-100 dark:bg-espresso-850 dark:hover:bg-espresso-800 border border-latte/75 dark:border-caramel/15 hover:border-cinnamon/50 dark:hover:border-caramel/40 active:scale-[0.98] transition-all">
                         <div class="flex items-center gap-3.5 min-w-0">
-                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-roast/15 dark:bg-roast/30 text-roast dark:text-latte shrink-0 group-hover:bg-gradient-to-tr group-hover:from-roast group-hover:to-cinnamon group-hover:text-cream-50 transition-all">
+                            <div class="flex items-center justify-center w-11 h-11 rounded-xl bg-latte/40 dark:bg-roast/30 text-roast dark:text-caramel shrink-0 group-hover:bg-gradient-to-tr group-hover:from-roast group-hover:to-cinnamon group-hover:text-cream-50 transition-all">
                                 <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
                                 </svg>
@@ -314,87 +335,182 @@
             <!-- Subtle Warm Hairline Divider -->
             <div class="mx-5 sm:mx-6 border-t border-latte/70 dark:border-caramel/15"></div>
 
-            <!-- Biography & Ministry Profile Section (Collapsible Accordion) -->
-            <section id="bioSection" class="p-5 sm:p-6 flex-1" aria-labelledby="bio-heading">
+            <!-- About & Ministry Biography Section -->
+            <section class="p-5 sm:p-6" aria-labelledby="bio-heading">
                 <button
                     id="bioToggleBtn"
                     type="button"
                     aria-expanded="true"
-                    class="w-full min-h-[44px] flex items-center justify-between text-left group focus:outline-none">
+                    aria-controls="bioContent"
+                    class="w-full flex items-center justify-between text-left py-1 group">
                     <h2 id="bio-heading" class="font-display text-base sm:text-lg font-bold tracking-tight text-espresso-900 dark:text-cream-50">
                         About &amp; Ministry
                     </h2>
-                    <span id="bioToggleSymbol" class="w-8 h-8 flex items-center justify-center rounded-full bg-cream-100 dark:bg-espresso-800 border border-latte/80 dark:border-caramel/15 text-roast dark:text-caramel text-base leading-none group-hover:bg-cream-200 dark:group-hover:bg-espresso-700 transition-colors">
+                    <span
+                        id="bioToggleSymbol"
+                        aria-hidden="true"
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-cream-100 dark:bg-espresso-800 text-espresso-800 dark:text-caramel border border-latte/70 dark:border-caramel/15 text-base font-medium leading-none group-hover:border-cinnamon/50 transition-colors">
                         &minus;
                     </span>
                 </button>
 
-                <div id="bioContent" class="mt-4 space-y-4 text-sm leading-relaxed text-espresso-700/90 dark:text-latte/80">
+                <div id="bioContent" class="mt-3.5 space-y-3.5 text-sm leading-relaxed text-espresso-800/90 dark:text-latte/85">
                     <p>
-                        <strong class="font-semibold text-espresso-900 dark:text-cream-50">Rev. Dr. Sunny Prasad</strong> is an ordained minister of the Assemblies of God and serves as the Director for Youth and Worship Ministry for the Central District Council of South India Assemblies of God (CDSIAG Karnataka &amp; Goa). He is also the President of <strong class="font-semibold text-espresso-900 dark:text-cream-50">Enrich Ministries</strong>, a ministry that specializes in catering to the needs of the local church in the areas of worship and music and preparing the next generation to fulfill the mandate of the Kingdom.
+                        <strong class="font-semibold text-espresso-950 dark:text-cream-50">Rev. Dr. Sunny Prasad</strong> is an ordained minister of the Assemblies of God and serves as the Director for Youth and Worship Ministry for the Central District Council of South India Assemblies of God (CDSIAG Karnataka &amp; Goa). He is also the President of <strong class="font-semibold text-espresso-950 dark:text-cream-50">Enrich Ministries</strong>, a ministry that specializes in catering to the needs of the local church in the areas of worship and music and preparing the next generation to fulfill the mandate of the Kingdom.
+                    </p>
+                    <p>
+                        Apart from teaching <em class="text-espresso-950 dark:text-cream-100">Worship Leadership</em> courses at different Bible colleges, he specializes in conducting worship team seminars and workshops. He is an itinerant preacher and Bible teacher.
                     </p>
 
-                    <p>
-                        Apart from teaching <em class="text-roast dark:text-caramel not-italic font-medium">Worship Leadership</em> courses at different Bible colleges, he specializes in conducting worship team seminars and workshops. He is an itinerant preacher and Bible teacher.
-                    </p>
-
-                    <!-- Warm Highlight Cards for Education & Family -->
-                    <div class="grid grid-cols-1 gap-2.5 pt-1">
-                        <div class="p-4 rounded-2xl bg-white dark:bg-espresso-850 border border-latte/75 dark:border-caramel/15">
-                            <p class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-cinnamon dark:text-caramel mb-2">
-                                <span class="w-1.5 h-1.5 rounded-full bg-cinnamon dark:bg-caramel"></span>
+                    <!-- Credentials & Family Callout Cards -->
+                    <div class="pt-1 space-y-2.5">
+                        <!-- Education Card -->
+                        <div class="p-4 rounded-2xl bg-cream-100/90 dark:bg-espresso-850 border border-latte/80 dark:border-caramel/15">
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-cinnamon dark:text-caramel mb-2">
                                 Education
                             </p>
-                            <ul class="space-y-1.5 text-xs sm:text-sm text-espresso-800 dark:text-cream-200/90 leading-relaxed">
+                            <ul class="space-y-1.5 text-xs sm:text-[13px] text-espresso-800 dark:text-cream-200">
                                 <li class="flex items-start gap-2">
-                                    <span class="mt-1.5 w-1 h-1 rounded-full bg-mocha shrink-0"></span>
-                                    <span><strong class="font-medium text-espresso-900 dark:text-cream-50">BA (Psychology)</strong>, Bangalore University</span>
+                                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-cinnamon dark:bg-caramel shrink-0"></span>
+                                    <span><strong class="font-semibold text-espresso-950 dark:text-cream-50">BA (Psychology)</strong>, Bangalore University</span>
                                 </li>
                                 <li class="flex items-start gap-2">
-                                    <span class="mt-1.5 w-1 h-1 rounded-full bg-mocha shrink-0"></span>
-                                    <span><strong class="font-medium text-espresso-900 dark:text-cream-50">Masters in Divinity</strong>, Southern Asia Bible College</span>
+                                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-cinnamon dark:bg-caramel shrink-0"></span>
+                                    <span><strong class="font-semibold text-espresso-950 dark:text-cream-50">Masters in Divinity</strong>, Southern Asia Bible College</span>
                                 </li>
                                 <li class="flex items-start gap-2">
-                                    <span class="mt-1.5 w-1 h-1 rounded-full bg-mocha shrink-0"></span>
-                                    <span><strong class="font-medium text-espresso-900 dark:text-cream-50">Doctorate of Ministry (D.Min.)</strong>, Center for Global Leadership Development (SABC)</span>
+                                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-cinnamon dark:bg-caramel shrink-0"></span>
+                                    <span><strong class="font-semibold text-espresso-950 dark:text-cream-50">Doctorate of Ministry (D.Min.)</strong>, Center for Global Leadership Development (SABC)</span>
                                 </li>
                             </ul>
                         </div>
 
-                        <div class="p-4 rounded-2xl bg-white dark:bg-espresso-850 border border-latte/75 dark:border-caramel/15">
-                            <p class="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.14em] text-roast dark:text-mocha mb-1">
-                                <span class="w-1.5 h-1.5 rounded-full bg-roast dark:bg-mocha"></span>
+                        <!-- Family Card -->
+                        <div class="p-4 rounded-2xl bg-cream-100/90 dark:bg-espresso-850 border border-latte/80 dark:border-caramel/15">
+                            <p class="text-[11px] font-semibold uppercase tracking-wider text-cinnamon dark:text-caramel mb-1.5">
                                 Family
                             </p>
-                            <p class="text-xs sm:text-sm text-espresso-800 dark:text-cream-200/90 leading-relaxed">
-                                Resides in Bangalore with his wife, Sunitha, who ministers in marriage and family. They are blessed with two beautiful daughters, Sthuthi and Shreya.
+                            <p class="text-xs sm:text-[13px] leading-relaxed text-espresso-800 dark:text-cream-200">
+                                Resides in Bangalore with his wife, <strong class="font-semibold text-espresso-950 dark:text-cream-50">Sunitha</strong>, who ministers in marriage and family. They are blessed with two daughters, <strong class="font-semibold text-espresso-950 dark:text-cream-50">Sthuthi</strong> and <strong class="font-semibold text-espresso-950 dark:text-cream-50">Shreya</strong>.
                             </p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Warm Cream / Espresso Bottom Action Strip & Footer -->
-            <footer class="bg-cream-100/90 dark:bg-espresso-850 border-t border-latte/70 dark:border-caramel/15">
+            <!-- Editorial Footer Strip -->
+            <footer class="mt-auto">
                 <a
-                    href="https://wa.me/919844105095"
+                    href="https://wa.me/919844105095?text=Hello%20Dr.%20Sunny%20Prasad%2C%20I%20would%20like%20to%20connect%20regarding%20ministry%20%2F%20workshops."
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="group flex items-center justify-center gap-2 px-6 py-4 text-xs sm:text-sm font-medium text-roast dark:text-caramel hover:bg-cream-200/70 dark:hover:bg-espresso-800 transition-colors">
+                    class="group flex items-center justify-center gap-2 px-6 py-4 bg-cream-200/80 hover:bg-latte/70 dark:bg-espresso-850 dark:hover:bg-espresso-800 border-t border-latte/70 dark:border-caramel/15 text-xs sm:text-sm font-semibold text-espresso-900 dark:text-cream-100 transition-colors">
                     <span>Invite for Workshops &amp; Ministry</span>
-                    <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                    <svg class="w-4 h-4 text-cinnamon dark:text-caramel group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                     </svg>
                 </a>
-                <div class="px-6 py-2.5 bg-espresso-950 text-center">
+                <div class="px-6 py-2.5 bg-espresso-950 text-center space-y-1.5">
                     <p class="text-[11px] tracking-wide text-latte/70">
                         &copy; <span id="currentYear"></span> Rev. Dr. Sunny Prasad &bull; Enrich Ministries
                     </p>
+                    <button
+                        id="openOgModalBtn"
+                        type="button"
+                        class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-medium tracking-wide text-caramel/80 hover:text-cream-50 bg-espresso-850 hover:bg-espresso-800 border border-caramel/20 transition-colors">
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                        </svg>
+                        <span>WhatsApp Link Preview Thumbnail</span>
+                    </button>
                 </div>
             </footer>
 
         </article>
     </main>
+
+    <!-- WhatsApp Link Preview & 1200x630 Thumbnail Generator Modal -->
+    <div
+        id="ogModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="ogModalTitle"
+        class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso-950/80 backdrop-blur-md">
+        <div class="w-full max-w-md rounded-3xl bg-cream-50 dark:bg-espresso-900 border border-latte/80 dark:border-caramel/20 shadow-2xl overflow-hidden">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-5 py-4 border-b border-latte/70 dark:border-caramel/15">
+                <div>
+                    <h3 id="ogModalTitle" class="font-display text-base font-bold text-espresso-900 dark:text-cream-50">
+                        WhatsApp Link Preview
+                    </h3>
+                    <p class="text-[11px] text-mocha dark:text-latte/70">
+                        1200 &times; 630px Open Graph Thumbnail
+                    </p>
+                </div>
+                <button
+                    id="closeOgModalBtn"
+                    type="button"
+                    aria-label="Close thumbnail preview"
+                    class="w-9 h-9 flex items-center justify-center rounded-full bg-cream-100 hover:bg-cream-200 dark:bg-espresso-800 dark:hover:bg-espresso-700 text-espresso-900 dark:text-cream-50 transition-colors">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Simulated WhatsApp Bubble Preview -->
+            <div class="p-5 space-y-4">
+                <div class="p-3 rounded-2xl bg-[#E7DFD5] dark:bg-[#111B21] border border-latte/60 dark:border-white/5">
+                    <div class="rounded-xl overflow-hidden bg-white dark:bg-[#1F2C34] shadow-sm border border-black/5 dark:border-white/5">
+                        <!-- Live 1200x630 Canvas Thumbnail -->
+                        <canvas
+                            id="ogCanvas"
+                            width="1200"
+                            height="630"
+                            class="w-full h-auto block aspect-[1200/630] bg-espresso-900">
+                        </canvas>
+                        <!-- WhatsApp Link Metadata Preview -->
+                        <div class="p-3 space-y-0.5 text-left">
+                            <p class="text-xs font-semibold text-espresso-900 dark:text-cream-50 line-clamp-1">
+                                Dr. Sunny Prasad | Enrich Ministries &amp; Youth Worship Director
+                            </p>
+                            <p class="text-[11px] text-espresso-700/80 dark:text-latte/70 line-clamp-2 leading-snug">
+                                President, Enrich Ministries &bull; Director – Youth &amp; Worship Ministry, CDSIAG (Karnataka &amp; Goa).
+                            </p>
+                            <p class="text-[10px] text-mocha dark:text-caramel/75 pt-0.5 truncate">
+                                enrichministries.github.io
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Optional Custom Photo Upload & Download Controls -->
+                <div class="flex flex-col sm:flex-row gap-2.5">
+                    <label class="flex-1 flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-2xl bg-cream-100 hover:bg-cream-200 dark:bg-espresso-850 dark:hover:bg-espresso-800 text-espresso-900 dark:text-cream-100 border border-latte/80 dark:border-caramel/20 text-xs font-medium cursor-pointer transition-colors">
+                        <svg class="w-4 h-4 text-cinnamon dark:text-caramel shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5" />
+                        </svg>
+                        <span>Add Portrait Photo</span>
+                        <input id="ogPhotoInput" type="file" accept="image/*" class="hidden" />
+                    </label>
+
+                    <button
+                        id="downloadOgBtn"
+                        type="button"
+                        class="flex-1 flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-2xl bg-gradient-to-r from-cinnamon via-[#854E2F] to-roast hover:brightness-110 text-cream-50 text-xs font-semibold shadow-md border border-caramel/25 transition-all active:scale-[0.98]">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                        </svg>
+                        <span>Download PNG</span>
+                    </button>
+                </div>
+
+                <p class="text-[11px] text-center text-espresso-700/75 dark:text-latte/65 leading-relaxed">
+                    Upload the downloaded <strong class="font-medium text-espresso-900 dark:text-cream-100">whatsapp-preview.png</strong> to the same folder as <code class="text-[10px] px-1 py-0.5 rounded bg-cream-200 dark:bg-espresso-800">index.html</code> so WhatsApp displays it automatically.
+                </p>
+            </div>
+        </div>
+    </div>
 
     <!-- Mobile Thumb-Zone Sticky Quick Bar -->
     <nav
@@ -479,12 +595,18 @@
             const toastEl = document.getElementById('toast');
             const toastMessageEl = document.getElementById('toastMessage');
             const currentYearEl = document.getElementById('currentYear');
+            const openOgModalBtn = document.getElementById('openOgModalBtn');
+            const closeOgModalBtn = document.getElementById('closeOgModalBtn');
+            const ogModal = document.getElementById('ogModal');
+            const ogCanvas = document.getElementById('ogCanvas');
+            const ogPhotoInput = document.getElementById('ogPhotoInput');
+            const downloadOgBtn = document.getElementById('downloadOgBtn');
 
             let toastTimeout = null;
+            let customThumbImg = null;
 
             /**
              * Display a non-blocking toast notification.
-             * @param {string} message - Message to display.
              */
             function showToast(message) {
                 if (!toastEl || !toastMessageEl) return;
@@ -502,68 +624,63 @@
             }
 
             /**
-             * Apply light or dark theme and update toggle icons.
-             * @param {boolean} isDark - Whether dark mode should be enabled.
+             * Sync sun/moon icon visibility with the active theme.
              */
-            function applyTheme(isDark) {
-                if (isDark) {
-                    htmlEl.classList.add('dark');
-                    sunIcon.classList.remove('hidden');
-                    moonIcon.classList.add('hidden');
-                } else {
-                    htmlEl.classList.remove('dark');
-                    sunIcon.classList.add('hidden');
-                    moonIcon.classList.remove('hidden');
-                }
+            function updateThemeIcons() {
+                const isDark = htmlEl.classList.contains('dark');
+                if (sunIcon) sunIcon.classList.toggle('hidden', !isDark);
+                if (moonIcon) moonIcon.classList.toggle('hidden', isDark);
             }
 
             /**
-             * Initialize theme, defaulting to the rich espresso dark aesthetic unless saved as light.
+             * Initialize theme (defaults to dark espresso unless 'light' was saved).
              */
             function initTheme() {
                 try {
-                    const savedTheme = localStorage.getItem('sp_card_theme');
-                    if (savedTheme === 'light') {
-                        applyTheme(false);
+                    const saved = localStorage.getItem('sunnyPrasadTheme');
+                    if (saved === 'light') {
+                        htmlEl.classList.remove('dark');
                     } else {
-                        applyTheme(true);
+                        htmlEl.classList.add('dark');
                     }
                 } catch (error) {
-                    applyTheme(true);
+                    htmlEl.classList.add('dark');
                 }
+                updateThemeIcons();
             }
 
-            // Theme Toggle Click Handler
-            themeToggleBtn.addEventListener('click', () => {
-                const isNowDark = !htmlEl.classList.contains('dark');
-                applyTheme(isNowDark);
-                try {
-                    localStorage.setItem('sp_card_theme', isNowDark ? 'dark' : 'light');
-                } catch (error) {
-                    // Ignore storage restrictions
-                }
-            });
+            if (themeToggleBtn) {
+                themeToggleBtn.addEventListener('click', () => {
+                    const isDark = htmlEl.classList.toggle('dark');
+                    updateThemeIcons();
+                    try {
+                        localStorage.setItem('sunnyPrasadTheme', isDark ? 'dark' : 'light');
+                    } catch (error) {
+                        // Ignore storage restrictions in sandboxed environments
+                    }
+                });
+            }
 
             /**
-             * Generate and trigger download of a standard .vcf (vCard 3.0) contact file.
+             * Generate and download a .vcf contact file (vCard).
              */
             function downloadVCard() {
                 try {
-                    const vCardLines = [
+                    const vcard = [
                         'BEGIN:VCARD',
                         'VERSION:3.0',
                         'N:Prasad;Sunny;;Rev. Dr.;',
                         'FN:Rev. Dr. Sunny Prasad',
-                        'ORG:Enrich Ministries / CDSIAG',
-                        'TITLE:President, Enrich Ministries | Director – Youth & Worship Ministry',
-                        'TEL;TYPE=CELL,VOICE:+919844105095',
+                        'ORG:Enrich Ministries;CDSIAG Youth & Worship Ministry',
+                        'TITLE:President & Director - Youth and Worship Ministry',
+                        'TEL;TYPE=CELL,VOICE,WHATSAPP:+919844105095',
                         'URL:https://enrichministries.github.io/Enrich-/',
-                        'ADR;TYPE=HOME:;;Bangalore;Karnataka;;India',
-                        'NOTE:Ordained Minister (Assemblies of God). Director for Youth & Worship Ministry (CDSIAG Karnataka & Goa). President of Enrich Ministries. YouTube: @sunnysunitha',
+                        'ADR;TYPE=WORK:;;Bangalore;Karnataka;;India',
+                        'NOTE:Ordained Minister (Assemblies of God). Director for Youth & Worship Ministry (CDSIAG Karnataka & Goa). President of Enrich Ministries.',
                         'END:VCARD'
-                    ];
+                    ].join('\r\n');
 
-                    const blob = new Blob([vCardLines.join('\r\n')], { type: 'text/vcard;charset=utf-8' });
+                    const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
                     const url = URL.createObjectURL(blob);
                     const link = document.createElement('a');
                     link.href = url;
@@ -571,85 +688,341 @@
                     document.body.appendChild(link);
                     link.click();
                     document.body.removeChild(link);
-                    URL.revokeObjectURL(url);
-
+                    setTimeout(() => URL.revokeObjectURL(url), 1000);
                     showToast('Contact card (.vcf) downloaded');
                 } catch (error) {
-                    console.error('vCard generation failed:', error);
-                    showToast('Unable to download contact card');
+                    console.error('vCard download failed:', error);
+                    showToast('Unable to download contact');
                 }
             }
 
-            saveContactBtn.addEventListener('click', downloadVCard);
+            if (saveContactBtn) {
+                saveContactBtn.addEventListener('click', downloadVCard);
+            }
             if (mobileSaveBtn) {
                 mobileSaveBtn.addEventListener('click', downloadVCard);
             }
 
             /**
-             * Copy text reliably inside iframe or standard browser environments using execCommand fallback.
-             * @param {string} text - Text to copy to clipboard.
-             * @returns {boolean} True if copy succeeded.
+             * Copy text to clipboard using a temporary textarea fallback (iFrame-safe).
              */
-            function copyTextFallback(text) {
-                const textArea = document.createElement('textarea');
-                textArea.value = text;
-                textArea.setAttribute('readonly', '');
-                textArea.style.position = 'fixed';
-                textArea.style.top = '-9999px';
-                textArea.style.left = '-9999px';
-                document.body.appendChild(textArea);
-                textArea.select();
-                textArea.setSelectionRange(0, text.length);
-
-                let success = false;
+            function copyToClipboard(text) {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                let copied = false;
                 try {
-                    success = document.execCommand('copy');
-                } catch (err) {
-                    success = false;
+                    copied = document.execCommand('copy');
+                } catch (error) {
+                    copied = false;
                 }
-                document.body.removeChild(textArea);
-                return success;
+                document.body.removeChild(textarea);
+                return copied;
             }
 
             /**
-             * Share the digital business card via Web Share API or copy details to clipboard.
+             * Share digital card via native Web Share API or clipboard fallback.
              */
-            async function handleShare() {
+            async function shareCard() {
+                const shareUrl = 'https://enrichministries.github.io/Enrich-/';
                 const shareData = {
-                    title: 'Rev. Dr. Sunny Prasad | Digital Business Card',
+                    title: 'Dr. Sunny Prasad | Enrich Ministries',
                     text: 'Connect with Rev. Dr. Sunny Prasad – President, Enrich Ministries & Director for Youth and Worship Ministry (CDSIAG).',
-                    url: window.location.href
+                    url: shareUrl
                 };
 
-                try {
-                    if (navigator.share && window.location.protocol.startsWith('http')) {
+                if (navigator.share) {
+                    try {
                         await navigator.share(shareData);
-                        showToast('Card shared successfully');
-                    } else {
-                        const fallbackText = `${shareData.title}\nWhatsApp: https://wa.me/919844105095\nWebsite: https://enrichministries.github.io/Enrich-/`;
-                        const copied = copyTextFallback(fallbackText);
-                        showToast(copied ? 'Contact details copied to clipboard' : 'Ready to share');
-                    }
-                } catch (error) {
-                    if (error.name !== 'AbortError') {
-                        const fallbackText = `${shareData.title}\nWhatsApp: https://wa.me/919844105095\nWebsite: https://enrichministries.github.io/Enrich-/`;
-                        const copied = copyTextFallback(fallbackText);
-                        showToast(copied ? 'Contact details copied to clipboard' : 'Share canceled');
+                        return;
+                    } catch (error) {
+                        if (error && error.name === 'AbortError') return;
                     }
                 }
+
+                const copied = copyToClipboard(shareUrl);
+                showToast(copied ? 'Card link copied to clipboard' : 'Share link: ' + shareUrl);
             }
 
-            shareBtn.addEventListener('click', handleShare);
+            if (shareBtn) {
+                shareBtn.addEventListener('click', shareCard);
+            }
             if (mobileShareBtn) {
-                mobileShareBtn.addEventListener('click', handleShare);
+                mobileShareBtn.addEventListener('click', shareCard);
             }
 
             // Expand / Collapse Biography Section with Minimalist + / − Indicator
-            bioToggleBtn.addEventListener('click', () => {
-                const isHidden = bioContent.classList.toggle('hidden');
-                bioToggleSymbol.innerHTML = isHidden ? '&plus;' : '&minus;';
-                bioToggleBtn.setAttribute('aria-expanded', String(!isHidden));
+            if (bioToggleBtn && bioContent && bioToggleSymbol) {
+                bioToggleBtn.addEventListener('click', () => {
+                    const isHidden = bioContent.classList.toggle('hidden');
+                    bioToggleSymbol.innerHTML = isHidden ? '&plus;' : '&minus;';
+                    bioToggleBtn.setAttribute('aria-expanded', String(!isHidden));
+                });
+            }
+
+            /**
+             * Draw a rounded rectangle path on a 2D canvas context.
+             */
+            function drawRoundedRect(ctx, x, y, width, height, radius) {
+                ctx.beginPath();
+                ctx.moveTo(x + radius, y);
+                ctx.lineTo(x + width - radius, y);
+                ctx.quadraticCurveTo(x + width, y, x + width, y + radius);
+                ctx.lineTo(x + width, y + height - radius);
+                ctx.quadraticCurveTo(x + width, y + height, x + width - radius, y + height);
+                ctx.lineTo(x + radius, y + height);
+                ctx.quadraticCurveTo(x, y + height, x, y + height - radius);
+                ctx.lineTo(x, y + radius);
+                ctx.quadraticCurveTo(x, y, x + radius, y);
+                ctx.closePath();
+            }
+
+            /**
+             * Render the 1200x630 WhatsApp Open Graph thumbnail matching the Espresso & Warm Cream palette.
+             */
+            function renderWhatsAppThumbnail() {
+                if (!ogCanvas) return;
+                const ctx = ogCanvas.getContext('2d');
+                if (!ctx) return;
+
+                const W = 1200;
+                const H = 630;
+
+                // 1. Deep Espresso Gradient Background
+                const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+                bgGrad.addColorStop(0, '#2B1B12');
+                bgGrad.addColorStop(0.45, '#17110E');
+                bgGrad.addColorStop(1, '#0E0A08');
+                ctx.fillStyle = bgGrad;
+                ctx.fillRect(0, 0, W, H);
+
+                // 2. Warm Caramel & Cinnamon Ambient Glows
+                const glowLeft = ctx.createRadialGradient(230, 170, 20, 230, 170, 380);
+                glowLeft.addColorStop(0, 'rgba(215, 181, 146, 0.24)');
+                glowLeft.addColorStop(1, 'rgba(215, 181, 146, 0)');
+                ctx.fillStyle = glowLeft;
+                ctx.fillRect(0, 0, W, H);
+
+                const glowRight = ctx.createRadialGradient(1040, 520, 20, 1040, 520, 420);
+                glowRight.addColorStop(0, 'rgba(148, 92, 57, 0.30)');
+                glowRight.addColorStop(1, 'rgba(148, 92, 57, 0)');
+                ctx.fillStyle = glowRight;
+                ctx.fillRect(0, 0, W, H);
+
+                // 3. Refined Editorial Frame Border
+                drawRoundedRect(ctx, 32, 32, W - 64, H - 64, 34);
+                ctx.strokeStyle = 'rgba(215, 181, 146, 0.22)';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                // 4. Left Side: Caramel-Ringed Portrait / Monogram Emblem
+                const cx = 245;
+                const cy = 315;
+                const outerR = 148;
+                const innerR = 136;
+
+                const ringGrad = ctx.createLinearGradient(cx - outerR, cy - outerR, cx + outerR, cy + outerR);
+                ringGrad.addColorStop(0, '#764F34');
+                ringGrad.addColorStop(0.5, '#D7B592');
+                ringGrad.addColorStop(1, '#945C39');
+
+                ctx.beginPath();
+                ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
+                ctx.fillStyle = ringGrad;
+                ctx.fill();
+
+                ctx.beginPath();
+                ctx.arc(cx, cy, innerR + 4, 0, Math.PI * 2);
+                ctx.fillStyle = '#15100D';
+                ctx.fill();
+
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(cx, cy, innerR, 0, Math.PI * 2);
+                ctx.clip();
+
+                if (customThumbImg) {
+                    // Center-crop uploaded photo inside the circular frame
+                    const scale = Math.max((innerR * 2) / customThumbImg.width, (innerR * 2) / customThumbImg.height);
+                    const drawW = customThumbImg.width * scale;
+                    const drawH = customThumbImg.height * scale;
+                    ctx.drawImage(customThumbImg, cx - drawW / 2, cy - drawH / 2, drawW, drawH);
+                } else {
+                    const monoBg = ctx.createRadialGradient(cx, cy - 30, 10, cx, cy, innerR);
+                    monoBg.addColorStop(0, '#382B22');
+                    monoBg.addColorStop(1, '#1D1612');
+                    ctx.fillStyle = monoBg;
+                    ctx.fillRect(cx - innerR, cy - innerR, innerR * 2, innerR * 2);
+
+                    ctx.fillStyle = '#EDE2D6';
+                    ctx.font = '800 72px "Plus Jakarta Sans", Inter, sans-serif';
+                    ctx.textAlign = 'center';
+                    ctx.textBaseline = 'middle';
+                    ctx.fillText('Dr. SP', cx, cy + 4);
+                }
+                ctx.restore();
+
+                // 5. Right Side: Typography & Ministry Credentials
+                const textX = 445;
+
+                // Top Eyebrow Pill
+                drawRoundedRect(ctx, textX, 118, 465, 42, 21);
+                ctx.fillStyle = 'rgba(215, 181, 146, 0.14)';
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(215, 181, 146, 0.32)';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                ctx.fillStyle = '#D7B592';
+                ctx.font = '600 17px Inter, sans-serif';
+                ctx.textAlign = 'left';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('ORDAINED MINISTER  •  ASSEMBLIES OF GOD', textX + 24, 140);
+
+                // Display Name
+                ctx.fillStyle = '#FAF6F1';
+                ctx.font = '800 68px "Plus Jakarta Sans", Inter, sans-serif';
+                ctx.fillText('Dr. Sunny Prasad', textX, 232);
+
+                // Primary Role
+                ctx.fillStyle = '#D7B592';
+                ctx.font = '700 30px Inter, sans-serif';
+                ctx.fillText('President, Enrich Ministries', textX, 298);
+
+                // Secondary Role
+                ctx.fillStyle = 'rgba(224, 201, 177, 0.84)';
+                ctx.font = '400 24px Inter, sans-serif';
+                ctx.fillText('Director – Youth & Worship Ministry', textX, 344);
+                ctx.fillText('CDSIAG (Karnataka & Goa)', textX, 378);
+
+                // Category Pills Row
+                const pills = [
+                    { label: 'Youth Minister', highlight: true },
+                    { label: 'Worship Educator', highlight: false },
+                    { label: 'Bangalore, India', highlight: false }
+                ];
+
+                let pillX = textX;
+                const pillY = 426;
+                ctx.font = '600 18px Inter, sans-serif';
+
+                pills.forEach((pill) => {
+                    const textW = ctx.measureText(pill.label).width;
+                    const pillW = textW + 40;
+                    drawRoundedRect(ctx, pillX, pillY, pillW, 42, 21);
+                    if (pill.highlight) {
+                        const pillGrad = ctx.createLinearGradient(pillX, pillY, pillX + pillW, pillY);
+                        pillGrad.addColorStop(0, '#945C39');
+                        pillGrad.addColorStop(1, '#764F34');
+                        ctx.fillStyle = pillGrad;
+                        ctx.fill();
+                        ctx.fillStyle = '#FAF6F1';
+                    } else {
+                        ctx.fillStyle = 'rgba(250, 246, 241, 0.08)';
+                        ctx.fill();
+                        ctx.strokeStyle = 'rgba(215, 181, 146, 0.22)';
+                        ctx.lineWidth = 1;
+                        ctx.stroke();
+                        ctx.fillStyle = '#EDE2D6';
+                    }
+                    ctx.fillText(pill.label, pillX + 20, pillY + 22);
+                    pillX += pillW + 14;
+                });
+
+                // Bottom Contact Footer Strip inside Thumbnail
+                ctx.beginPath();
+                ctx.moveTo(textX, 506);
+                ctx.lineTo(W - 76, 506);
+                ctx.strokeStyle = 'rgba(215, 181, 146, 0.2)';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                ctx.fillStyle = '#A98463';
+                ctx.font = '500 20px Inter, sans-serif';
+                ctx.fillText('Digital Business Card  •  WhatsApp: +91 98441 05095', textX, 544);
+            }
+
+            /**
+             * Open and close handlers for the WhatsApp Preview Thumbnail Modal.
+             */
+            function openOgModal() {
+                if (!ogModal) return;
+                ogModal.classList.remove('hidden');
+                ogModal.classList.add('flex');
+                if (document.fonts && document.fonts.ready) {
+                    document.fonts.ready.then(renderWhatsAppThumbnail);
+                } else {
+                    renderWhatsAppThumbnail();
+                }
+            }
+
+            function closeOgModal() {
+                if (!ogModal) return;
+                ogModal.classList.add('hidden');
+                ogModal.classList.remove('flex');
+            }
+
+            if (openOgModalBtn) {
+                openOgModalBtn.addEventListener('click', openOgModal);
+            }
+            if (closeOgModalBtn) {
+                closeOgModalBtn.addEventListener('click', closeOgModal);
+            }
+            if (ogModal) {
+                ogModal.addEventListener('click', (event) => {
+                    if (event.target === ogModal) {
+                        closeOgModal();
+                    }
+                });
+            }
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && ogModal && !ogModal.classList.contains('hidden')) {
+                    closeOgModal();
+                }
             });
+
+            // Optional Portrait Photo Upload for the 1200x630 Thumbnail
+            if (ogPhotoInput) {
+                ogPhotoInput.addEventListener('change', (event) => {
+                    const file = event.target.files && event.target.files[0];
+                    if (!file) return;
+                    const reader = new FileReader();
+                    reader.onload = (loadEvent) => {
+                        const img = new Image();
+                        img.onload = () => {
+                            customThumbImg = img;
+                            renderWhatsAppThumbnail();
+                            showToast('Portrait added to WhatsApp thumbnail');
+                        };
+                        img.src = loadEvent.target.result;
+                    };
+                    reader.readAsDataURL(file);
+                });
+            }
+
+            // Export 1200x630 PNG Thumbnail
+            if (downloadOgBtn) {
+                downloadOgBtn.addEventListener('click', () => {
+                    try {
+                        renderWhatsAppThumbnail();
+                        const dataUrl = ogCanvas.toDataURL('image/png');
+                        const link = document.createElement('a');
+                        link.href = dataUrl;
+                        link.download = 'whatsapp-preview.png';
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                        showToast('whatsapp-preview.png (1200×630) downloaded');
+                    } catch (error) {
+                        console.error('Thumbnail export failed:', error);
+                        showToast('Unable to download thumbnail');
+                    }
+                });
+            }
 
             // Set Footer Year & Initialize Theme on Load
             if (currentYearEl) {
